@@ -5,4 +5,6 @@ void test()
   if (a == 1)
   {
   }
+  int x1;
+  int y = x1;
 }
