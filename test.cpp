@@ -7,4 +7,6 @@ void test()
   }
   int x1;
   int y = x1;
+  int y1;
+  y = y1;
 }
